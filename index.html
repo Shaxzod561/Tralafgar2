@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- ----------Part 1 ---------- -->
+<div class="header">
+    <div class="container">
+        <div class="header_container">
+            <img class="header_img" src="./images/1.svg" alt="Logo">
+
+            <!-- Hamburger icon -->
+            <div class="header_link" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="header_list" id="nav-menu">
+                <li class="header_item"><a class="header_text">Home</a></li>
+                <li class="header_item"><a class="header_text">Find a doctor</a></li>
+                <li class="header_item"><a class="header_text">Apps</a></li>
+                <li class="header_item"><a class="header_text">Testimonials</a></li>
+                <li class="header_item"><a class="header_text">About us</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('nav-menu');
+
+    toggle.addEventListener('click', () => {
+        menu.classList.toggle('active');
+        toggle.classList.toggle('open');
+    });
+</script>
+
+
+<!-- ----------Part 2 ---------- -->
+
+<div class="page">
+    <div class="container">
+        <div class="page_container">
+            <span class="page_span" data-aos="fade-up">
+                <h1 class="page_span_title animate__animated animate__fadeInUp">Virtual healthcare for you</h1>
+                <p class="page_span_text1 animate__animated animate__fadeInUp animate__delay-1s">
+                    Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone
+                </p>
+                <p class="page_span_text2 animate__animated animate__fadeInUp animate__delay-2s">
+                    Consult today
+                </p>
+            </span>
+            <img class="page_img" src="./images/2.jpg" alt="Doctor Illustration" data-aos="zoom-in">
+        </div>
+    </div>
+</div>
+
+<!-- ----------Part 3 ---------- -->
+
+<div class="footer">
+    <div class="container">
+        <div class="footer_container">
+            <span class="footer_span" data-aos="fade-up">
+                <h1 class="footer_title animate__animated animate__fadeInUp">Our services</h1>
+                <hr class="footer_hr">
+                <p class="footer-text animate__animated animate__fadeInUp animate__delay-1s">
+                    We provide to you the best choiches for you. Adjust it to your health needs and make sure your undergo treatment with our highly qualified doctors you can consult with us which type of service is suitable for your health
+                </p>
+            </span>
+
+            <nav class="footer_navbar">
+                <ul class="footer_list">
+                    <li class="footer_item" data-aos="fade-up">
+                        <img class="footer_img" src="./images/3.png" alt="">
+                    </li>
+                    <li class="footer_item" data-aos="fade-up" data-aos-delay="100">
+                        <img class="footer_img" src="./images/4.svg" alt="">
+                        <h2 class="footer_navbar_title">Online pharmacy</h2>
+                        <p class="footer_navbar_text">Buy your medicines with our mobile application with a simple delivery system</p>
+                    </li>
+                    <li class="footer_item" data-aos="fade-up" data-aos-delay="200">
+                        <img class="footer_img" src="./images/5.png" alt="">
+                        <h2 class="footer_navbar_title">Consultation</h2>
+                        <p class="footer_navbar_text">Free consultation with our trusted doctors and get the best recommendations</p>
+                    </li>
+                    <li class="footer_item" data-aos="fade-up" data-aos-delay="300">
+                        <img class="footer_img" src="./images/6.svg" alt="">
+                        <h2 class="footer_navbar_title">Details info</h2>
+                        <p class="footer_navbar_text">Get detailed information about your health status</p>
+                    </li>
+                    <li class="footer_item" data-aos="fade-up" data-aos-delay="400">
+                        <img class="footer_img" src="./images/7.png" alt="">
+                        <h2 class="footer_navbar_title">Emergency care</h2>
+                        <p class="footer_navbar_text">You can get 24/7 urgent care for yourself or your children and your lovely family</p>
+                    </li>
+                    <li class="footer_item" data-aos="fade-up" data-aos-delay="500">
+                        <img class="footer_img" src="./images/8.png" alt="">
+                        <h2 class="footer_navbar_title">Tracking</h2>
+                        <p class="footer_navbar_text">Track and save your medical history and health data</p>
+                    </li>
+                </ul>
+            </nav>
+
+            <a class="footer_link" href="#" data-aos="fade-up" data-aos-delay="600">Learn more</a>
+        </div>
+    </div>
+</div>
+
+<!-- ----------Part 4 ---------- -->
+<div class="section">
+    <div class="container">
+        <div class="section_container">
+            <img class="section_img" src="./images/9.png" alt="Illustration" data-aos="fade-right">
+            <span class="section_span" data-aos="fade-left">
+                <h1 class="section_title animate__animated animate__fadeInUp">Leading healthcare providers</h1>
+                <hr class="section_hr">
+                <p class="section_text animate__animated animate__fadeInUp animate__delay-1s">
+                    Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone. To us, it’s not just work. We take pride in the solutions we deliver
+                </p>
+                <button class="section_btn animate__animated animate__fadeInUp animate__delay-2s">Learn more</button>
+            </span>
+        </div>
+    </div>
+</div>
+
+
+<!-- ----------Part 5 ---------- -->
+
+<div class="main">
+    <div class="container">
+        <div class="main_container">
+            <span class="main_span" data-aos="fade-right">
+                <h1 class="main_title animate__animated animate__fadeInUp">Download our mobile apps</h1>
+                <hr class="main_hr">
+                <p class="main_text animate__animated animate__fadeInUp animate__delay-1s">
+                    Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedious forms, long calls, or administrative hassle) and securely
+                </p>
+                <button class="main_btn animate__animated animate__fadeInUp animate__delay-2s">
+                    Download 
+                    <img class="main_btn_icon" src="./images/zz.svg" alt="Download icon">
+                </button>
+            </span>
+
+            <img class="main_img" src="./images/10.png" alt="Mobile App Illustration" data-aos="fade-left">
+        </div>
+    </div>
+</div>
+
+
+<!-- ----------Part 6 ---------  -->
+
+ <div class="content">
+    <div class="container">
+        <div class="content_container">
+            <h1 class="content_title animate__animated animate__fadeInUp" data-aos="fade-up">
+                What our customers are saying
+            </h1>
+            <hr class="content_hr" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="content_span" data-aos="fade-up" data-aos-delay="200">
+                <nav class="content_navbar">
+                    <img class="img_navbar" src="./images/11.png" alt="Customer image">
+                    <div class="title_navbar">
+                        <h2>Edward Newgate</h2>
+                        <p class="text_navbar">Founder Circle</p>
+                    </div>
+                </nav>
+                <p class="content_text">
+                    “Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedious forms, long calls, or administrative hassle) and securely”
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- ----------Part 7 --------- -->
+
+<div class="sidebar">
+  <div class="container">
+    <div class="sidebar_container" data-aos="fade-up">
+      <h1 class="sidebar_title animate__animated animate__fadeInDown">Check out our latest article</h1>
+      <hr class="sidebar_hr">
+
+      <nav class="sidebar_navbar">
+        <ul class="sidebar_list">
+          <li class="sidebar_item" data-aos="zoom-in" data-aos-delay="100">
+            <img class="sidebar_img" src="./images/12.png" alt="">
+            <h2 class="title_sidebar">Disease detection, check up in the laboratory</h2>
+            <p class="sidebar_text">In this case, the role of the health laboratory is very important to do a disease detection...</p>
+            <span class="sidebar_span">Read more <img class="sidebar_span_img" src="./images/xz.svg" alt=""></span>
+          </li>
+          <li class="sidebar_item" data-aos="zoom-in" data-aos-delay="200">
+            <img class="sidebar_img" src="./images/13.png" alt="">
+            <h2 class="title_sidebar">Herbal medicines that are safe for consumption</h2>
+            <p class="sidebar_text">Herbal medicine is very widely used at this time because of its very good for your health...</p>
+            <span class="sidebar_span">Read more <img class="sidebar_span_img" src="./images/xz.svg" alt=""></span>
+          </li>
+          <li class="sidebar_item" data-aos="zoom-in" data-aos-delay="300">
+            <img class="sidebar_img" src="./images/14.png" alt="">
+            <h2 class="title_sidebar">Natural care for healthy facial skin</h2>
+            <p class="sidebar_text">A healthy lifestyle should start from now and also for your skin health. There are some...</p>
+            <span class="sidebar_span">Read more <img class="sidebar_span_img" src="./images/xz.svg" alt=""></span>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="sidebar_btn" data-aos="fade-up" data-aos-delay="400">View all</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ----------Part 8 ---------- -->
+
+<div class="aside" data-aos="fade-up">
+  <div class="container">
+    <div class="aside_container">
+      <div class="aside_info">
+        <a class="aside_link" href="#"><img class="aside_img" src="./images/16.svg" alt="Logo"></a>
+        <p class="aside_text1">Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone</p>
+        <p class="aside_text2">© Trafalgar PTY LTD 2020. All rights reserved</p>
+      </div>
+
+      <nav class="aside_navbar">
+        <ul class="aside_list">
+          <li class="aside_item">
+            <h2 class="aside_title">Company</h2>
+            <a href="#"><p class="text_aside">About</p></a>
+            <a href="#"><p class="text_aside">Testimonials</p></a>
+            <a href="#"><p class="text_aside">Find a doctor</p></a>
+            <a href="#"><p class="text_aside">Apps</p></a>
+          </li>
+          <li class="aside_item">
+            <h2 class="aside_title">Region</h2>
+            <a href="#"><p class="text_aside">Indonesia</p></a>
+            <a href="#"><p class="text_aside">Singapore</p></a>
+            <a href="#"><p class="text_aside">Hong Kong</p></a>
+            <a href="#"><p class="text_aside">Canada</p></a>
+          </li>
+          <li class="aside_item">
+            <h2 class="aside_title">Help</h2>
+            <a href="#"><p class="text_aside">Help center</p></a>
+            <a href="#"><p class="text_aside">Contact support</p></a>
+            <a href="#"><p class="text_aside">Instructions</p></a>
+            <a href="#"><p class="text_aside">How it works</p></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
